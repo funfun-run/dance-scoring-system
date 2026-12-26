@@ -119,3 +119,7 @@ dance-scoring-system/
 ├── check_env.py                       # 环境诊断工具
 └── 启动GUI.bat                        # Windows GUI 一键启动
 ```
+
+## License / 许可证
+
+Project-owned original material: [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). See [license scope](LICENSE-SCOPE.md) for exclusions, third-party terms, and prior grants.
